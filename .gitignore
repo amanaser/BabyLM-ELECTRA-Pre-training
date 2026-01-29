@@ -1,0 +1,22 @@
+# Data and Models
+data/
+*.zip
+*.pt
+*.bin
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+
+# Logs
+logs/
